@@ -21,13 +21,19 @@
 
 ## Как опубликовать
 
-1. Сохрани копию текущих файлов репозитория (или создай отдельную ветку).
-2. Загрузи в папку публикации **всё содержимое** `FREEMAN-2027-update` с заменой: `index.html`, `style.css`, `app.js`, `reviews.js`, `episodes.js`, `sitemap.xml`, `terms.html`, `privacy.html`, `accessibility.html`, папку `assets` целиком (включая `assets/audio`) и `.nojekyll`. Файл подтверждения Google `google75eea0fd4ad6bb7d.html` оставь.
-3. **Удали из репозитория** старые файлы, которых больше нет: `trainer-price.js`, `assets/2.png`, `assets/brand-board.jpg`, `assets/myphoto.png`, `assets/otziv1–8.jpg`, `assets/student1–6.png`, `assets/portrait-city.jpg`, `assets/portrait-light.jpg`. Сайт их не использует, а в открытом репозитории они доступны по прямой ссылке.
-4. Дождись публикации GitHub Pages, открой сайт и обнови страницу без кеша (Ctrl+F5).
-5. Проверь: плеер, вкладки и фильтры выпусков, тест уровня, кнопки Tribute, страницы документов, мобильную версию.
-6. Проверь превью ссылки: отправь адрес сайта себе в Telegram. Если превью старое, отправь ссылку боту @WebpageBot, он обновит кеш Telegram. Для Facebook — [Sharing Debugger](https://developers.facebook.com/tools/debug/).
-7. В Search Console отправь карту сайта заново: `https://freemanhebrew.github.io/ivritwithfreeman/sitemap.xml`.
+Эта папка — рабочая копия репозитория `Freemanhebrew/ivritwithfreeman` (в ней есть скрытая папка `.git`). Сайт уже опубликован на GitHub Pages: https://freemanhebrew.github.io/ivritwithfreeman/
+
+Чтобы выложить изменения, в этой папке выполни:
+
+```
+git add -A
+git commit -m "что изменилось"
+git push
+```
+
+Через 1–2 минуты GitHub Pages обновит сайт. После правок `style.css` или `app.js` увеличь номер `?v=` в ссылках на них в `index.html`, иначе браузеры покажут старую версию.
+
+История репозитория очищена 11.12.2026. Полная копия старой истории лежит в `../архив-истории-github/`. Старые версии сайта и превью — в `../старое/`.
 
 ## Что проверить самому
 
