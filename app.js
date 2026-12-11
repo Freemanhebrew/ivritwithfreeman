@@ -231,10 +231,10 @@ const tiles=[...document.querySelectorAll('.fx-tile .button')].map(a=>a.getAttri
 const ext=h=>/^https?:/.test(h);
 const P={
  gui:{img:'product-guide-660.webp',lv:['b','Бэт+'],name:'Практикум «Иврит без зажимов»',price:'59 ₪',ps:'один раз, навсегда',cta:'Купить',href:tiles[0],n:59},
- buk:{img:'product-bukva-card-700.webp',pos:'buk',lv:['b','Бэт+'],name:'Тренажёр «Одна буква решает»',price:'119 ₪',ps:'один раз, навсегда',cta:'Купить',href:tiles[1],n:119},
+ buk:{img:'product-bukva-660.webp',lv:['b','Бэт+'],name:'Тренажёр «Одна буква решает»',price:'119 ₪',ps:'один раз, навсегда',cta:'Купить',href:tiles[1],n:119},
  sub:{img:'product-podcast-660.webp',lv:['g','Гимэль+'],name:'Подписка на подкаст',price:'225 ₪',ps:'первый месяц, дальше 250 ₪',cta:'Выбрать тариф',href:tiles[2],n:225},
  arc:{img:'product-archive-660.webp',lv:['b','Бэт+'],name:'Архив сезона 1',price:'1490 ₪',ps:'один раз, навсегда',cta:'Купить архив',href:tiles[3],n:1490},
- les:{img:'freeman-talk-560.webp',pos:'les',lv:['range','Бэт — hэй'],name:'Индивидуальные занятия',price:'от 800 ₪',ps:'в месяц, 4 занятия',cta:'Обсудить занятия',href:tiles[4]}
+ les:{img:'product-lessons-660.webp',lv:['range','Бэт — hэй'],name:'Индивидуальные занятия',price:'от 800 ₪',ps:'в месяц, 4 занятия',cta:'Обсудить занятия',href:tiles[4]}
 };
 const plural=(n,a,b,c)=>{const m=n%10,h=n%100;return m===1&&h!==11?a:m>=2&&m<=4&&(h<12||h>14)?b:c};
 const epN=()=>{const t=document.querySelector('[data-ep="n"]');const n=parseInt(t&&t.textContent,10);return n>0?n:83};
@@ -266,7 +266,7 @@ const R={
 let goal='listen',level='g',unsure=false;
 const lvH=l=>`<span class="lv lv-${l[0]}">${l[1]}</span>`;
 const aH=(p,cls)=>`<a class="button ${cls}" href="${p.href}"${ext(p.href)?' target="_blank" rel="noopener"':''}>${p.cta}</a>`;
-const img=p=>`<img class="fx-img${p.pos?' pos-'+p.pos:''}" src="assets/${p.img}" alt="" width="1200" height="560" loading="lazy">`;
+const img=p=>`<img class="fx-img${p.pos?' pos-'+p.pos:''}" src="assets/${p.img}" alt="" width="1200" height="655" loading="lazy">`;
 function render(){
  const [m,why,gain,pk,pw]=R[goal][level];const a=P[m],b=P[pk];const g=typeof gain==='function'?gain():gain;
  const sum=a.n&&b.n?`Вместе: <b>${a.n+b.n} ₪</b>${m==='sub'||pk==='sub'?' в первый месяц':''}.`:'Можно начать с одного и добавить второе позже.';

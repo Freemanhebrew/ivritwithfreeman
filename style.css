@@ -494,7 +494,7 @@ figure.level-photo,figure.lessons-photo,figure.presence-photo,figure.final-photo
 .fx-main,.fx-pair{display:flex;flex-direction:column;border-radius:24px;overflow:hidden}
 .fx-main{background:linear-gradient(180deg,#2a2218,#151412);border:1px solid #cba46c80}
 .fx-pair{background:#17181a;border:1px solid #ffffff1a}
-.fx-img{width:100%;height:auto;aspect-ratio:1200/560;object-fit:cover;object-position:50% 50%;display:block;background:#000}
+.fx-img{width:100%;height:auto;aspect-ratio:1200/655;object-fit:cover;object-position:50% 50%;display:block;background:#000}
 .fx-pair .fx-img{opacity:.85}
 .fx-img.pos-buk{object-position:50% 44%}.fx-img.pos-les{object-position:50% 22%}
 .fx-in{padding:22px 24px 22px;display:flex;flex-direction:column;flex:1}
